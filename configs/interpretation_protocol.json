@@ -1,0 +1,6 @@
+{
+  "frozen_primary_artifact": "results/primary_m1_seed0",
+  "analysis_artifacts": ["results/interpretation/attribution", "results/interpretation/shap_extended", "results/interpretation/candidate_evidence", "results/interpretation/pysr_v3"],
+  "constraint": "SHAP, ALE, conditional surfaces, wave/peak displays, and PySR summarize the fitted frozen weather-plus-calendar map. They are conditional model descriptions, not causal estimates or identified biological laws.",
+  "pysr_note": "Full PySR reruns require Julia in addition to the optional Python dependencies."
+}

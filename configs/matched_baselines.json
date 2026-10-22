@@ -1,0 +1,6 @@
+{
+  "purpose": "Matched rate-representation baselines retain the SIRS solver, observation operator, local multiple-shooting layout, and fixed rho/gamma/omega while changing the declared rate map.",
+  "baseline_kinds": ["calendar_only", "date_fourier_h6", "uniform_pooling_calendar"],
+  "frozen_results": "results/matched_baselines",
+  "runner": "src/SIRS_PINN_v2/scripts/run_hong_kong_matched_baselines.py"
+}

@@ -1,0 +1,24 @@
+name: csf-hard-rk4-repro
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - numpy=1.26.4
+  - pandas=2.1.4
+  - scipy=1.12.0
+  - matplotlib=3.10.8
+  - pytorch=2.1.2
+  - pytorch-cuda=12.1
+  - pip
+  - pip:
+      # Optional frozen-map interpretation / symbolic-regression stack.
+      # PySR also requires Julia; see README.md.
+      - shap==0.49.1
+      - scikit-learn==1.4.2
+      - statsmodels==0.14.6
+      - sympy==1.14.0
+      - lightgbm==4.6.0
+      - pysr==1.5.10

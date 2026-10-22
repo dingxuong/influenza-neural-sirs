@@ -1,0 +1,10 @@
+{
+  "included_frozen_sensitivity_artifacts": {
+    "multiseed": "results/sensitivity/multiseed",
+    "rho": "results/sensitivity/rho",
+    "gamma_omega": "results/sensitivity/gamma_omega",
+    "history_weeks": "results/sensitivity/history",
+    "shared_heterologous_competition_M2": "results/sensitivity/m2"
+  },
+  "interpretation": "Ranges across seeds or scenario grids are sensitivity summaries; they are not confidence intervals or Bayesian credible intervals."
+}

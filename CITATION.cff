@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the accompanying manuscript."
+type: software
+title: "Type-specific reconstruction gains from environmental inputs in influenza surveillance time series"
+authors:
+  - family-names: Ding
+    given-names: Xudong
+  - family-names: Cheng
+    given-names: Huidong
+  - family-names: Meng
+    given-names: Xinzhu
+
+license: MIT

@@ -1,0 +1,10 @@
+# Optional packages for frozen-map interpretation, extended analysis, and
+# symbolic-regression reruns.  PySR additionally needs a working Julia
+# installation; it is not needed for primary-model verification or reruns.
+-r requirements-core.txt
+shap==0.49.1
+scikit-learn==1.4.2
+statsmodels==0.14.6
+sympy==1.14.0
+lightgbm==4.6.0
+pysr==1.5.10

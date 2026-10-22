@@ -1,0 +1,7 @@
+# Core numerical stack used for the frozen manuscript runs.
+# Use Python 3.10; see README.md for the locally checked environment.
+numpy==1.26.4
+pandas==2.1.4
+scipy==1.12.0
+matplotlib==3.10.8
+torch==2.1.2

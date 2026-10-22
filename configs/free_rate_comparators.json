@@ -1,0 +1,8 @@
+{
+  "purpose": "Structural free-rate comparators; not Bayesian posterior inference and not forecast experiments.",
+  "shared_contract": {"rho": 1.62, "gamma": 0.3333333333333333, "omega": 0.005555555555555556, "segment_weeks": 26, "epochs": 1500, "patience": 350},
+  "cubic_spline": {"seed": 0, "spline_basis": 18, "beta_smoothness_weight": 0.0},
+  "weekly_rw1": {"seed": 0, "beta_smoothness_weights": [0.1, 1.0, 10.0]},
+  "frozen_results": "results/free_rate_comparators",
+  "runner": "src/SIRS_PINN_v2/scripts/run_hong_kong_free_beta_comparator.py"
+}

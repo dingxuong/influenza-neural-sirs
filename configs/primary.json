@@ -1,0 +1,23 @@
+{
+  "trajectory": "pre_2020",
+  "representation": "weekly_mean",
+  "history_weeks": 4,
+  "history_common_support_weeks": 4,
+  "epochs": 1200,
+  "segment_weeks": 26,
+  "seed": 0,
+  "learning_rate": 0.001,
+  "hidden_dim": 64,
+  "num_heads": 1,
+  "attention_dropout": 0.0,
+  "model_variant": "weather_attention_calendar_m1",
+  "calendar_harmonic_1_max_logit_amplitude": 0.45,
+  "calendar_harmonic_2_max_logit_amplitude": 0.25,
+  "continuity_weight": 1.0,
+  "beta_smoothness_weight": 0.0,
+  "patience": 350,
+  "rho": 1.62,
+  "gamma": 0.3333333333333333,
+  "omega": 0.005555555555555556,
+  "dynamics_variant": "independent_sirs"
+}

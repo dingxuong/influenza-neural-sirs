@@ -1,0 +1,28 @@
+Table 2 H1 difference 0.0548, relative 9.4%
+Table 2 H3 difference 0.0924, relative 10.5%
+Table 2 B difference 0.1280, relative 15.1%
+Settings led by type pct {'B': 31, 'H3': 25, 'H1': 7}
+Settings led by type gap {'B': 27, 'H3': 36}
+Table S21 3 180 1.62 [('H1', 7.93), ('H3', 11.32), ('B', 14.69)]
+Table S21 2 365 1.62 [('H1', 13.96), ('H3', 27.0), ('B', 22.14)]
+Table S21 2 180 1.62 [('H1', 18.26), ('H3', 24.69), ('B', 22.33)]
+Table S21 2 90 1.62 [('H1', 10.77), ('H3', 27.74), ('B', 25.88)]
+windows305 H1 positive pairs 17 of 20
+windows305 H3 positive pairs 20 of 20
+windows305 B positive pairs 4 of 20
+windows309 H1 positive pairs 15 of 15
+windows309 H3 positive pairs 15 of 15
+windows309 B positive pairs 9 of 15
+Four weeks, B original309 16.45%
+Four weeks, B crop309 16.18%
+Four weeks, B aligned -5.08%
+Four weeks, B reset -52.25%
+H1 UV mean share 33.14%
+H3 UV mean share 17.55%
+B UV mean share 11.64%
+H3: both ALE differences negative 52
+B: negative temperature, positive ozone 42
+Largest UV share grid [47, 16, 0]
+Largest UV share window [9, 6, 5]
+Grouped ranks and counts checked for 21 type-variable combinations.
+ALE direction counts checked for 84 type-variable-lag combinations.

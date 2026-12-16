@@ -4,6 +4,16 @@ Code for **Type-specific reconstruction gains from environmental inputs in influ
 
 This project uses lagged weather and air-quality inputs to reconstruct weekly surveillance series for influenza A(H1N1), A(H3N2) and B. Type-specific neural networks estimate weekly transmission rates from four preceding weeks of environmental observations and calendar terms. Independent SIRS systems are integrated with daily RK4 steps and fitted by local multiple shooting to 309 weekly Hong Kong observations from 2014–2019.
 
+## Reproduce the reported comparisons
+
+Run the following command from the repository root with Python 3.10 or later. It uses the standard library and requires no downloads or model training.
+
+```bash
+python revision/verify.py
+```
+
+The [analysis guide](revision/README.md) maps the derived results to Table 2, Figures 7 and 8, and the supplementary sensitivity analyses. It also explains how to regenerate seven figures from these summaries. The original training workflow below requires separate inputs.
+
 ## Installation
 
 Use Python 3.10 and install the core dependencies:
@@ -16,7 +26,7 @@ Primary training uses CUDA-enabled PyTorch 2.1.2 and float64 arithmetic. Choose 
 
 ## Data
 
-Obtain surveillance, weather and air-quality data from the official providers listed in [data/README.md](data/README.md). That guide describes the required input columns, directory layout and preprocessing conventions. Third-party datasets, processed data, saved results and model weights are not distributed in this repository.
+Obtain surveillance, weather and air-quality data from the official providers listed in [data/README.md](data/README.md). That guide describes the required input columns, directory layout and preprocessing conventions. This repository includes derived fit summaries. Obtain the underlying observations from the providers. Model checkpoints and processed observation series are excluded.
 
 ## Usage
 
@@ -47,6 +57,7 @@ See [docs/WORKFLOWS.md](docs/WORKFLOWS.md) for available tasks and their inputs.
 
 ## Repository structure
 
+- `revision/`: derived fit summaries, numerical checks and figure scripts.
 - `scripts/`: preprocessing, training and analysis entry points.
 - `src/SIRS_PINN_v2/`: models, numerical solvers and analysis implementations.
 - `configs/`: model settings and analysis protocols.

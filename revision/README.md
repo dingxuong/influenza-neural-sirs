@@ -1,6 +1,6 @@
 # Reconstruction gains and environmental attribution
 
-These files support numerical checks of the fitted models and redraw selected figures. They contain derived summaries of the Hong Kong surveillance analysis. Rebuilding the fits from observations also requires the historical inputs, training configuration and model artifacts. See the [data guide](../data/README.md) and [original workflows](../docs/WORKFLOWS.md).
+These files support numerical checks of the fitted models and redraw selected figures. They contain derived summaries of the Hong Kong surveillance analysis. See [Refitting and attribution](REFIT.md) to build the study inputs from five provider files and refit the paired sensitivity comparisons. See the [data guide](../data/README.md) and [original workflows](../docs/WORKFLOWS.md).
 
 ## Run from the repository root
 
@@ -29,4 +29,4 @@ E and C denote segmented in-sample R² for the environmental model and the match
 
 The run labels formal0–formal2 identify the main fits. g01–g63 index the settings in grid.csv. L labels encode history length and initialisation on 305 weeks. keep labels identify refits retaining internal dates. short labels identify two- and three-week fits on 309 weeks. cpu1–cpu4 are additional reference fits. These analyses overlap in the underlying data and some initialisation labels.
 
-The scripts check arithmetic, counts and plots from fitted summaries. They do not run the sensitivity refits or recompute Shapley values from checkpoints. Figure S21 uses observed weekly values and is outside the supplied plot set.
+The two commands above work directly from summaries. See the [refit guide](REFIT.md) for training, attribution and the optional local reconstruction of Figure S21.
